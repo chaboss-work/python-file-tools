@@ -32,7 +32,7 @@ python bulk_renamer.py ./photos --undo --apply
 Every script has `--help` with all options.
 
 ## Need more automation?
-The **[Python Automation Starter Pack](https://whop.com/chaboss/products/python-automation-starter-pack-ba/)**
+The **Python Automation Starter Pack**
 ($9) adds four more tools in the same style:
 
 - **Report Builder:** CSV/Excel to a summary report in Excel, a pivot table without Excel.
@@ -40,8 +40,8 @@ The **[Python Automation Starter Pack](https://whop.com/chaboss/products/python-
 - **Duplicate Finder:** identical files by content, shows the wasted space.
 - **Site Monitor:** price, stock or page-change alerts to Telegram.
 
-More ready-made code (Telegram and Discord bot templates, TradingView indicators, a Roblox starter kit) is in the
-**[Chaboss Dev Kits](https://whop.com/chaboss/)** store.
+More ready-made code (Telegram and Discord bot templates, TradingView indicators, a Roblox starter kit)
+is moving to our **[itch.io store](https://chaboss-work.itch.io/)** (Roblox kits are already there; the rest is back soon).
 
 ## License
 MIT. Use, change and share freely.
