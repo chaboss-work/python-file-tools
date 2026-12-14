@@ -32,7 +32,7 @@ python bulk_renamer.py ./photos --undo --apply
 Every script has `--help` with all options.
 
 ## Need more automation?
-The **Python Automation Starter Pack**
+The **[Python Automation Starter Pack](https://3d-room.exz.info/p/python-automation-pack)**
 ($9) adds four more tools in the same style:
 
 - **Report Builder:** CSV/Excel to a summary report in Excel, a pivot table without Excel.
@@ -41,7 +41,7 @@ The **Python Automation Starter Pack**
 - **Site Monitor:** price, stock or page-change alerts to Telegram.
 
 More ready-made code (Telegram and Discord bot templates, TradingView indicators, a Roblox starter kit)
-is moving to our **[itch.io store](https://chaboss-work.itch.io/)** (Roblox kits are already there; the rest is back soon).
+is in our **[store](https://3d-room.exz.info/)**.
 
 ## License
 MIT. Use, change and share freely.
